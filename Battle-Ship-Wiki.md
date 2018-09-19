@@ -6,4 +6,6 @@ Team 8:
 * Ned Azariah Ng 
 * Hoang Huy An (Team Leader)
 The group is about to do "Battle Ship" game project.
-2. Overview of the gameplay
+2. Overview of the Gameplay
+
+
