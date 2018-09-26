@@ -5,6 +5,7 @@ Team 8:
 * Cheng Chin Shin
 * Ned Azariah Ng 
 * Hoang Huy An (Team Leader)
+* Haider 
 The group is about to do "Battle Ship" game project.
 2. Overview of the Gameplay
 
