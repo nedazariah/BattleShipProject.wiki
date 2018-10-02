@@ -8,3 +8,7 @@ after building, click at run.sh file to run and play the game.
 
 ![2](https://user-images.githubusercontent.com/43191241/46344344-7322cf80-c673-11e8-8f68-360b1911734c.PNG)
 ![3](https://user-images.githubusercontent.com/43191241/46344358-76b65680-c673-11e8-89b5-9191e65497f2.jpeg)
+![4](https://user-images.githubusercontent.com/43191241/46344439-b8df9800-c673-11e8-8838-4a254cc1244d.jpeg)
+![5](https://user-images.githubusercontent.com/43191241/46344470-d3b20c80-c673-11e8-8638-5e407068ff26.jpeg)
+![6](https://user-images.githubusercontent.com/43191241/46344474-d6146680-c673-11e8-9f8b-68eb3198ae3f.jpeg)
+![7](https://user-images.githubusercontent.com/43191241/46344477-d7de2a00-c673-11e8-89b1-28f5c0049089.jpeg)
