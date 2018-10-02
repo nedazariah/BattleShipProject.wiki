@@ -6,3 +6,5 @@ click at the Build.sh file to create battleship game for window.
 
 after building, click at run.sh to run the game.
 
+![2](https://user-images.githubusercontent.com/43191241/46344344-7322cf80-c673-11e8-8f68-360b1911734c.PNG)
+![3](https://user-images.githubusercontent.com/43191241/46344358-76b65680-c673-11e8-89b5-9191e65497f2.jpeg)
