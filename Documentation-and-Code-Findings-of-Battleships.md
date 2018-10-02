@@ -8,7 +8,11 @@
 
 **4. GameController.vb:** The role of this class is to control the game by managing the user input and returning the current state in which the game is currently being used.
 
-**5. GameLogic.vb: ** This is the main logic where the game gets instruction on how to execute itself. Like what size to open the graphics window, loading its resources, do while loop on which the game runs until a certain condition is true. For example in the code for GameLogic the game runs until the CurrentState is equal to the GameState.
+**5. GameLogic.vb: ** This is the main logic where the game gets instruction on how to execute itself. Like what size to open the graphics window, loading its resources, do while loop on which the game runs until a certain condition is true. For example in the code for GameLogic the game runs until the CurrentState is equal to the GameState.'
+
+**6. GameResources.vb: ** On this class the resources of the game are loading like the images, sound effects, music, game fonts, and other methods in the class make use of them to load them corresponding to the game state.
+
+
 
 
 
