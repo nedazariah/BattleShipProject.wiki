@@ -12,6 +12,14 @@
 
 **6. GameResources.vb: ** On this class the resources of the game are loading like the images, sound effects, music, game fonts, and other methods in the class make use of them to load them corresponding to the game state.
 
+**7. GameState.vb: ** This is an enumerator on which states of the game exist.
+
+**8. HighScoreController.vb: ** This controls what scores will be displayed and rank the high scores accordingly.
+
+**9. MenuController.vb: ** On this module of the game the menu is handled, and user controls from the menus are handled including the main menu, game menu and the setting of the menu.
+
+**10. UtilityFunctions.vb: ** Includes all the utility methods for drawing and interacting with the mouse.
+
 
 
 
