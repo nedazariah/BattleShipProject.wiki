@@ -1,3 +1,3 @@
-![logo](https://user-images.githubusercontent.com/43191051/45724801-6077b780-bbea-11e8-8014-40b6c19d2b4c.jpg)
+![header](https://user-images.githubusercontent.com/43191051/46384739-8ae96a80-c6ea-11e8-8f06-af15ec57e4ac.jpg)
 # Welcome to our BattleShip Project!
 
