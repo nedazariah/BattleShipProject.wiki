@@ -16,3 +16,8 @@
 6. Adding the match start time point and end time point:
 * The program will be improved with the record of start time point and end time point of the matches. 
 
+7. Change music and sound effects:
+* Player will be able to change the music being played in game.
+
+8. Change the presentation of the game
+* The entire look and feel of the game to look more modern.
